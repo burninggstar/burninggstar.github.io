@@ -13,128 +13,161 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".flex-the-bar").slideToggle());
+            $(".closex").click(() => $(".flex-the-bar").fadeOut());
+        }
+    )
+</script>
     </head>
     <body>
         <!--this part stacks vertically :P-->
-    <p>
-    <p class="header">
-       Abbie Ahlbrandt
-    </p>
-        <p>
+      <div 
+    class="flex-the-bar">
+        <p class="header">
+        Abbie Ahlbrandt
+        </p>
+        <div class="flex-the-bar">
         <p class="nav-bar">
         <a href="/">
             Home
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/about">
             About
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/posters">
             Posters
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/paintings">
             Paintings
         </a>
         </p>
-    <br/>
-    <p> 
-        <p class="sections">
+         <div class="closex">&#x2715;</div>
+        </div>
+    </div>
+    <div class="hamburger">&#9776;</div>
+    
+    <div class="page-container-bio">
+        <p class="pages-other">
         <b>Posters</b>
-    </p>
+        </p>
     <br/>
-    <h3>
-        When the Rain Fall (2026)
-    </h3>
+    <p class="page-bio">
+        As a Graphic Designer, I make a lot of posters. Both creatively and professionally, they can all be found here.
+    </p>
+    </div>
+    <br/>
+
+    <p class="project-title">
+        <b>When the Rain Fall (2026)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/bob-marley.jpg"
     alt="three houses on hills with rain clouds above them"
     class="artwork-photos">
-    <p>
+    </div>
+    <div class="project-second-child">
+    <p class="project-bio">
         <i>Digital Illustration</i>
     </p>
     <p>
         Based on a popular Bob Marley song.
     </p>
+    </div>
+    </div>
     <br/>
-    <h3>
-        Makeup Your Life (2026)
-    </h3>
+
+    <p class="project-title-pink">
+        <b>Makeup Your Life (2026)</b>
+    </p>
+
+    <div class="project-container-pink">
+    <div class="project-child">
     <img src="../assests/makeup.jpg"
     alt="a makeup palette where each color is named for a different postive attribute of life"
     class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Digital Illustration</i>
     </p>
     <p>
         This poster represents the significance makeup has in my life.
     </p>
+    </div>
+    </div>
+
     <br/>
-    <h3>
-        The Fruit (2026)
-    </h3>
+    <p class="project-title">
+        <b>The Fruit (2026)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/orange.png"
     alt="an orange and orange slice pictured with the day you plant the seed is not the day you eat the fruit written"
     class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Digital Illustration</i>
     </p>
     <p>
         Created for the 2026 Lunar New Year Fest in Fayetteville, Arkansas. This poster centers around the themes for the Year of the Fire Horse- rebirth, growth, and connection. The orange is a common symbol during Lunar New Year, so I combined it with a phrase that encompasses the longevity of life. I used Adobe Illustrator to create this.
     </p>
+    </div>
+    </div>
+
     <br/>
-    <div
-    class="footer">
-    <p>
+      <div class="footer">
         <p class="footer-title">
         AA
-    </p>
-        <p>
+        </p>
+    <div class="flex-the-footer">
         <p class="footer-text">
         <a href="/">
             Home
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/about">
             About
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/posters">
             Posters
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+        <div class="flex-the-icons">
         <p>
             <a href="https://www.instagram.com/abbiemade.jpeg?utm_source=qr"
             target="_blank"
@@ -150,10 +183,12 @@
             >
             <img src="../assests/linkedin.png" class="app-icons">
             </a>
-        </p>
-    <p> 
+        </p> 
+        </div>
+    </div>
+    </br>
     <p class="footer-text">
         Copyright © 2026 Abbie Ahlbrandt </p>
     </div>
-</body>
+    </body>
 </html>

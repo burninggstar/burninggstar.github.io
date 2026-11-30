@@ -13,127 +13,160 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".flex-the-bar").slideToggle());
+            $(".closex").click(() => $(".flex-the-bar").fadeOut());
+        }
+    )
+</script>
     </head>
     <body>
         <!--this part stacks vertically :P-->
-    <p>
-    <p class="header">
-       Abbie Ahlbrandt
-    </p>
-        <p>
+      <div 
+    class="flex-the-bar">
+        <p class="header">
+        Abbie Ahlbrandt
+        </p>
+        <div class="flex-the-bar">
         <p class="nav-bar">
         <a href="/">
             Home
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/about">
             About
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/posters">
             Posters
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+         <div class="closex">&#x2715;</div>
+        </div>
+    </div>
+    <div class="hamburger">&#9776;</div>
+    
+    <div class="page-container-bio">
+        <p class="pages-other">
+        <b>Paintings</b> </p>
     <br/>
-    <p> 
-        <p class="sections">
-        <b>Paintings</b>
-    <br/>
-    <h3>
-        One Way (2026)
-    </h3>
+    <p class="page-bio">
+         Even though most of my work is digital, I try and create work outside of my main practice. These paintings are my side hustle and allow me to still create physical artwork and designs.
+    </p>
+    </div>
+
+    <p class="project-title">
+        <b>One Way (2026)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/oneway.jpg"
     alt="acrylic painting of a road with cars"
     class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Acrylic paint on canvas</i>
     </p>
     <p>
-        This piece was made to highlight the lack of infrastructure and pedestrian access in the US.
+        This piece was made to highlight the lack of infrastructure and pedestrian access across the US.
     </p>
+    </div>
+    </div>
+
     <br/>
-    <h3>
-        Delanie (2025)
-    </h3>
+
+
+    <p class="project-title-pink">
+        <b>Delanie (2025)</b>
+    </p>
+    <div class="project-container-pink">
+    <div class="project-child">
     <img src="../assests/Delanie.png"
     alt="acrylic painting of nachos, donuts, sushi, and flowers"
     class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Acrylic paint on canvas</i>
     </p>
     <p>
         This was a custom piece created for one of my close friends. The intention behind it is to represent her through an indirect portrait. The image contains her favorite foods, colors, and flowers. These culminate together to manifest her inner character and emotions.
     </p>
+    </div>
+    </div>
+
     <br/>
-    <h3>
-        Self-Portrait (2024)
-    </h3>
+
+    <p class="project-title">
+        <b>Self-Portrait (2024)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/selfportrait.jpg"
     alt="acrylic painting of a girl painting a canvas that depicts her painting another canvas"
     class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
        <i>Acrylic paint on canvas</i>
     </p>
     <p>
         This piece represents the continual cycle that is being an artist. As I age my skills evolve, and how I perceive myself changes as well. My current being is based upon the culmination of everyone I've ever been before.  My actions today are only possible because of the actions I made in the past. Through this painting, I wanted to showcase how I am still actively in the process of growing and learning, both artistically and personally.
     </p>
-    <div
-    class="footer">
-        
-    <p>
+    </div>
+    </div>
+    
+      <div class="footer">
         <p class="footer-title">
         AA
-    </p>
-        <p>
+        </p>
+    <div class="flex-the-footer">
         <p class="footer-text">
         <a href="/">
             Home
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/about">
             About
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/posters">
             Posters
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+        <div class="flex-the-icons">
         <p>
             <a href="https://www.instagram.com/abbiemade.jpeg?utm_source=qr"
             target="_blank"
@@ -149,8 +182,10 @@
             >
             <img src="../assests/linkedin.png" class="app-icons">
             </a>
-        </p>
-    <p> 
+        </p> 
+        </div>
+    </div>
+    </br>
     <p class="footer-text">
         Copyright © 2026 Abbie Ahlbrandt </p>
     </div>

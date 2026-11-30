@@ -13,7 +13,322 @@ a:hover {
     text-decoration: underline;
 }
 
-.small-text {
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    font-family: "Irish Grover";
+    display: flex;
+    font-size: 5px;
+}
+
+.hamburger {
+    color:#2A1649;
+    font-size: 45px;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.hamburger:hover {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.closex {
+    font-size: 35px;
+    color:#2A1649;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.closex:hover {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-bar {
+    font-size: 20px;
+    font-weight: 450;
+    margin-top: 4rem;
+    padding-left: 2rem;
+}
+
+.nav-bar:active {
+    color:#FFC2DE
+}
+
+.flex-the-bar {
+    display: none;
+    background: #f7effc;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.hero-statement {
+    font-size: 50px;
+    text-align: center;
+    margin: 15px;
+    font-weight: 625;
+}
+
+.hero-background {
+    background: url('/assests/Delanie80.png');
+    background-size: 100%;
+    padding-top: 5rem;
+    padding-left: 1rem;
+    padding-bottom: 6rem;
+    padding-right: 1rem;
+}
+
+.button {
+    font-size: 20px;
+    text-align: center;
+    width: 10rem;
+    height: 4rem;
+    border: 1px;
+        border-style: solid;
+        border-color:#f7effc;
+        border-radius: 15px;
+    background-color: #f7effc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: #2a1649;
+    color:#f7effc;
+    text-decoration: none;
+}
+
+.button:active {
+    color:#FFC2DE;
+    text-decoration: none;
+}
+
+.flex-the-button {
+    display: flex;
+    justify-content: center;
+}
+
+.sections {
+    font-size: 25px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.one-column {
+    display: flex;
+    flex-direction: column;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-bottom: 3rem;
+}
+
+.full-image {
+    width: 100%;
+    opacity: 80%;
+}
+
+.quote {
+    font-size: 35px;
+    font-style: oblique;
+    font-weight: 525;
+    text-align: center;
+    margin: 12px;
+}
+
+.quote-padding {
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+}
+
+.attribute {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.footer-title {
+    font-family:"Irish Grover";
+    font-size: 35px;
+    text-align: center;
+    margin: 5px;
+}
+
+.footer {
+    background-color: #FFC2DE;
+    padding: 1px;
+}
+
+.app-icons {
+    max-width: 2.5rem;
+}
+
+.footer-text {
+    font-size: 12px;
+    text-align: center;
+    font-weight: 500;
+    margin: 10px;
+}
+
+.flex-the-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.flex-the-icons {
+    display: flex;
+    gap: .5rem;
+    flex-direction: row;
+    align-items: center;
+}
+
+.smaller-photo {
+    display: flex;
+    max-width: 20rem;
+    margin-left: 2rem;
+    margin-bottom: 6rem;
+    margin-top: 3rem;
+}
+
+.sections {
+    font-size: 25px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5rem;
+    background-image: linear-gradient(to bottom, #FFC2DE, #FFC2DE 55%, #f7effc 55%, #f7effc);
+}
+
+.child {
+    display: flex;
+    flex-direction: column;
+    margin-left: 3.5rem;
+}
+
+.second-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 2rem;
+}
+
+.page-names {
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 4.6rem;
+}
+
+.page-about {
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    margin-left: .2rem;
+}
+
+.pages-other {
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-left: -1rem;
+}
+
+.page-container-bio {
+    background-image: linear-gradient(to bottom, #FFC2DE, #FFC2DE 50%);
+    margin-top: 1rem;
+    padding: 3rem;
+}
+
+.project-container-white {
+    background-image: linear-gradient(to bottom, #f7effc, #f7effc 50%);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    padding-bottom: 3rem;
+}
+
+.project-container-pink {
+    background-image: linear-gradient(to bottom, #ffc2de, #ffc2de 50%);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5rem;
+    padding-top: 1rem;
+    padding: 1rem;
+    padding-bottom: 5rem;
+}
+
+.project-title {
+    font-size: 25px;
+    margin-left: 1rem;
+    margin-top: 5rem;
+}
+
+.project-title-pink {
+    font-size: 25px;
+    padding-left: 1rem;
+    margin-top: 8rem;
+    background-color: #FFC2DE;
+    padding-top: 5rem;
+}
+
+.project-child {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+.project-second-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: -3rem;
+    width: 425px;
+}
+
+.page-bio {
+    margin-left: -.8rem;
+}
+
+
+
+@media screen and (min-width:768px) {
+    body {
+    font-family: "Montserrat";
+    background-color:#f7effc;
+    color:#2A1649;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+    .small-text {
     color:#2A1649;
     background-color:#FCF8FF;
     font-size: 20px;
@@ -42,6 +357,9 @@ a:hover {
     font-family: "Irish Grover";
     font-size: 55px;
     margin: 20px;
+    margin-bottom: -48px;
+    margin-left: 20px;
+    margin-top: 15px;
 }
 
 .nav-bar {
@@ -49,17 +367,35 @@ a:hover {
     font-weight: 450;
 }
 
+.flex-the-bar {
+    display: none;
+    background: #f7effc;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
 .nav-bar:active {
     color:#FFC2DE
 }
 
-.flex-the-bar {
-    margin: 0px 30px 0px 0px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 3rem;
+
+.hamburger {
+    color:#2A1649;
+    font-size: 40px;
+}
+
+.closex {
+    font-size: 40px;
+    color:#2A1649;
+    position: absolute;
+    top: 20px;
+    right: 20px;
 }
 
 .hero-statement {
@@ -112,6 +448,101 @@ a:hover {
     font-size: 25px;
 }
 
+.container {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    gap: 5rem;
+    background-image: linear-gradient(to bottom, #FFC2DE, #FFC2DE 50%, #f7effc 50%, #f7effc);
+}
+
+.child {
+    display: flex;
+    flex-direction: column;
+}
+
+.second-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: 8rem;
+    width: 500px;
+}
+
+.page-about {
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-left: .2rem;
+}
+
+.pages-other {
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    margin-left: -1rem;
+}
+
+.page-container-bio {
+    background-image: linear-gradient(to bottom, #FFC2DE, #FFC2DE 50%);
+    margin-top: 1rem;
+    padding: 3rem;
+}
+
+.project-container-white {
+    background-image: linear-gradient(to bottom, #f7effc, #f7effc 50%);
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    gap: 5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    padding-bottom: 3rem;
+}
+
+.project-container-pink {
+    background-image: linear-gradient(to bottom, #ffc2de, #ffc2de 50%);
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    gap: 5rem;
+    padding-top: 1rem;
+    padding: 1rem;
+    padding-bottom: 5rem;
+}
+
+.project-title {
+    font-size: 40px;
+    margin-left: 2rem;
+    margin-top: 5rem;
+}
+
+.project-title-pink {
+    font-size: 40px;
+    padding-left: 2rem;
+    margin-top: 8rem;
+    background-color: #FFC2DE;
+    padding-top: 5rem;
+}
+
+.project-child {
+    display: flex;
+    flex-direction: column;
+    max-width: 40%;
+}
+
+.project-second-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: 1rem;
+    width: 725px;
+}
+
+.page-bio {
+    margin-left: -.8rem;
+}
+
 .double-columns {
     display: flex;
     flex-direction: column;
@@ -124,18 +555,6 @@ a:hover {
     flex-direction: column;
     gap: 2rem;
     width: 50%;
-}
-
-@media screen and (min-width:320px) {
-    .double-columns {
-        display: flex;
-        flex-direction: row;
-        gap: 1.5rem;
-    }
-    .full-image {
-    width: 100%;
-    opacity: 80%;
-}
 }
 
 .quote {
@@ -191,6 +610,9 @@ a:hover {
 
 .smaller-photo {
     max-width: 30rem;
+    margin-left: 6rem;
+    margin-bottom: 6rem;
+    margin-top: 3rem;
 }
 
 .artwork-photos {
@@ -199,9 +621,57 @@ a:hover {
 
 .footer {
     background-color: #FFC2DE;
+    padding: 1.5rem;
 }
 
 * {
     margin: 0;
     padding: 0;
+}
+
+.flex-the-bar {
+   display: flex;
+   background: none;
+   position: relative;
+   width: auto;
+   height: auto;
+   top: auto;
+   right: auto;
+   bottom: auto;
+   left: auto;
+   margin: 0px 30px 0px 0px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+.hamburger {
+    display: none;
+}
+
+.closex {
+    display: none;
+}
+
+.double-columns {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.full-image {
+    width: 100%;
+    opacity: 80%;
+}
+
+    .double-columns {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+    .full-image {
+    width: 100%;
+    opacity: 80%;
+}
+
 }

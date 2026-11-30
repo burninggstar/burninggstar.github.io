@@ -13,97 +13,112 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".flex-the-bar").slideToggle());
+            $(".closex").click(() => $(".flex-the-bar").fadeOut());
+        }
+    )
+</script>
     </head>
     <body>
         <!--this part stacks vertically :P-->
-    <p>
-    <p class="header">
-       Abbie Ahlbrandt
-    </p>
-        <p>
+     <div 
+    class="flex-the-bar">
+        <div>
+            <p class="header">
+            Abbie Ahlbrandt
+            </p>
+        </div>
+        <div class="flex-the-bar">
         <p class="nav-bar">
-        <a href="/index.html">
+        <a href="/">
             Home
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/about">
             About
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/posters">
             Posters
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+         <div class="closex">&#x2715;</div>
+        </div>
+    </div>
+    <div class="hamburger">&#9776;</div>
     <br/>
-    <p> 
-        <p class="sections">
-        <b>About</b>
-    </p>
+    <div class="container">
+    <div class="child">
     <img src="../assests/Abbie-Ahlbrandt.jpg"
     alt="image of abbie ahlbrandt, smiling in a white peplum top"
     class="smaller-photo">
+    </div>
+    <div class="second-child">
+        <p class="page-about">
+        <b>About Me!</b>
+    </p>
+    <br/>
     <p> 
         Hello, my name is Abbie Ahlbrandt! I'm a current student at the University of Arkansas, with a major in Graphic Design and minors in Art History and Communication. I am a passionate graphic designer seeking to make impactful work and sustainable designs. Challenging social norms and breaking the mold are strategies I plan to implement into my work. I love to work with different mediums and try new things. Although my craft is mostly digital, I strive to create with physical media in my personal practice. I look forward to strengthening my skills and experiences through continuing my education.
     </p>
+</br>
     <p>
         I was born and raised in Tennessee, so I spend most of my time traveling between my home state and Arkansas. I love to travel to new places though, and try new things. When I'm not in school or making art, I'm usually spending time with my friends, reading, or volunteering.
     </p>
-    <div
-    class="footer">
-   <p>
+    </div>
+    </div>
+
+      <div class="footer">
         <p class="footer-title">
         AA
-    </p>
-        <p>
+        </p>
+    <div class="flex-the-footer">
         <p class="footer-text">
-        <a href="/index.html">
+        <a href="/">
             Home
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/about">
             About
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/posters">
             Posters
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+        <div class="flex-the-icons">
         <p>
             <a href="https://www.instagram.com/abbiemade.jpeg?utm_source=qr"
             target="_blank"
@@ -119,8 +134,10 @@
             >
             <img src="../assests/linkedin.png" class="app-icons">
             </a>
-        </p>
-    <p> 
+        </p> 
+        </div>
+    </div>
+    </br>
     <p class="footer-text">
         Copyright © 2026 Abbie Ahlbrandt </p>
     </div>

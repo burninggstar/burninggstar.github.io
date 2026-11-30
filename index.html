@@ -13,14 +13,25 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    </head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".flex-the-bar").slideToggle());
+            $(".closex").click(() => $(".flex-the-bar").fadeOut());
+        }
+    )
+</script>
+     </head>
     <body>
         <!--this part stacks vertically :P-->
-    <div 
+     <div 
     class="flex-the-bar">
-        <p class="header">
-        Abbie Ahlbrandt
-        </p>
+        <div>
+            <p class="header">
+            Abbie Ahlbrandt
+            </p>
+        </div>
         <div class="flex-the-bar">
         <p class="nav-bar">
         <a href="/">
@@ -51,8 +62,12 @@
             Paintings
         </a>
         </p>
+         <div class="closex">&#x2715;</div>
         </div>
     </div>
+    <div class="hamburger">&#9776;</div>
+    <br/>
+
     <div class="hero-background">
     <p class="hero-statement">
         Avid creator.
@@ -168,6 +183,7 @@
         </p> 
         </div>
     </div>
+    </br>
     <p class="footer-text">
         Copyright © 2026 Abbie Ahlbrandt </p>
     </div>

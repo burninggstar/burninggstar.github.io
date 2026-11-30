@@ -13,133 +13,158 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        function() {
+            $(".hamburger").click(() => $(".flex-the-bar").slideToggle());
+            $(".closex").click(() => $(".flex-the-bar").fadeOut());
+        }
+    )
+</script>
     </head>
     <body>
         <!--this part stacks vertically :P-->
-    <p>
-    <p class="header">
-       Abbie Ahlbrandt
-    </p>
-        <p>
+     <div 
+    class="flex-the-bar">
+        <p class="header">
+        Abbie Ahlbrandt
+        </p>
+        <div class="flex-the-bar">
         <p class="nav-bar">
         <a href="/">
             Home
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/about">
             About
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
-        <a href="/albums">
+        <a href="/redesigns">
             Redesigns
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/posters">
             Posters
         </a>
         </p>
 
-        <p>
         <p class="nav-bar">
         <a href="/paintings">
             Paintings
         </a>
         </p>
-    <br/>
-    <p> 
-        <p class="sections">
-        <b>Redesigns</b>
+         <div class="closex">&#x2715;</div>
+        </div>
+    </div>
+    <div class="hamburger">&#9776;</div>
+
+    <div class="page-container-bio">
+    <p class="pages-other">
+    <b>Redesigns</b>
     </p>
     <br/>
-    <h3>
-        The Rise and Fall of a Midwest Princess (2026)
-    </h3>
+    <p class="page-bio">Here I've taken already existing products, brands, and items and redone them. Whether for class or personal use, their original contexts have been reimagined.</p>
+    </div>
+
+    <br/>
+    <p class="project-title">
+        <b>The Rise and Fall of a Midwest Princess (2026)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/chappellroan.png"
     alt="black album with pink lettering on it"
     class="artwork-photos">
-    <p>
+    </div>
+    <div class="project-second-child">
+    <p class="project-bio">
         <i>Laserprinted digital design</i>
     </p>
-    <p>
+    <p class="project-bio">
         In Typographic Systems II, I redesigned this popular album only using typographic elements. I used opposing typefaces and colors to emphasize the duality of songs heard on the album and to also feel like the joyous, celebration of girlhood that the album is.
     </p>
+    </div>
+    </div>
     <br/>
- <h3>
-        Noodles Italian Restaurant (2026)
-    </h3>
+
+
+    <p class="project-title-pink">
+        <b>Noodles Italian Restaurant (2026)</b>
+    </p>
+    <div class="project-container-pink">
+    <div class="project-child">
     <img src="../assests/menu1.jpg"
-    alt="front of album cover"
-    class="artwork-photos">
-    <img src="../assests/drinks1.jpg"
-    alt="back of album cover"
-    class="artwork-photos">
+    alt="colorful menu">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Risograph printed digital design</i>
     </p>
     <p>
         For this redesign, I wanted to channel the family-friendly atmosphere of the restaurant. Using bright colors and clear fonts, I wanted this menu to appeal to all ages. 
     </p>
+    </div>
+    </div>
+
+
     <br/>
-    <h3>
-        Hello Future (2025)
-    </h3>
+    <p class="project-title">
+        <b>Hello Future (2025)</b>
+    </p>
+    <div class="project-container-white">
+    <div class="project-child">
     <img src="../assests/hellofront.png"
     alt="front of album cover"
     class="artwork-photos">
-    <img src="../assests/helloback.png"
-    alt="back of album cover"
-    class="artwork-photos">
+    </div>
+    <div class="project-second-child">
     <p>
         <i>Laserprinted digital design</i>
     </p>
     <p>
         I recontextualized this album to fit a vinyl concept. I went for bright colors with retro fonts to also reference the aesthetic of the album.
     </p>
-    <div
-    class="footer">
-    <p>
+    </div>
+    </div>
+    
+    <div class="footer">
         <p class="footer-title">
         AA
-    </p>
-        <p>
+        </p>
+    <div class="flex-the-footer">
         <p class="footer-text">
         <a href="/">
             Home
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/about">
             About
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/redesigns">
             Redesigns
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/posters">
             Posters
         </a>
         </p>
-        <p>
         <p class="footer-text">
         <a href="/paintings">
             Paintings
         </a>
         </p>
+        <div class="flex-the-icons">
         <p>
             <a href="https://www.instagram.com/abbiemade.jpeg?utm_source=qr"
             target="_blank"
@@ -155,8 +180,10 @@
             >
             <img src="../assests/linkedin.png" class="app-icons">
             </a>
-        </p>
-    <p> 
+        </p> 
+        </div>
+    </div>
+    </br>
     <p class="footer-text">
         Copyright © 2026 Abbie Ahlbrandt </p>
     </div>
